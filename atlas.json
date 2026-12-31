@@ -1,0 +1,763 @@
+{
+  "format": 3,
+  "canvas": [
+    1839,
+    855
+  ],
+  "rectFormat": "[x,y,width,height] in top-left native pixels",
+  "encoding": "PNG, 8-bit RGBA, straight alpha",
+  "guide": [
+    "Choose seasons[id - 1].lights[light].file. Every source rectangle uses local pixels without a seasonal sheet offset.",
+    "Draw cleanSky at the canvas origin for live astronomy. Insert sky effects before landscape. For a static preview use the selected panel’s proofSky instead.",
+    "Only Molas-1-night.png includes the separate proofSky strip. Every other panel’s proofSky points to cleanSky.",
+    "Draw landscape at the canvas origin. The colon is already in the landscape.",
+    "In digitKeys order, draw digitSources[position][digit] at destinations[position] using normal source-over alpha. Scale the complete canvas once."
+  ],
+  "landscape": [
+    0,
+    0,
+    1839,
+    855
+  ],
+  "cleanSky": [
+    0,
+    860,
+    1839,
+    275
+  ],
+  "proofSky": [
+    0,
+    1600,
+    1839,
+    275
+  ],
+  "proofSkyOnlyIn": "Molas-1-night.png",
+  "colon": {
+    "embedded": true,
+    "rect": [
+      890,
+      210,
+      69,
+      75
+    ]
+  },
+  "digitKeys": [
+    "H1",
+    "H2",
+    "M1",
+    "M2"
+  ],
+  "digitSources": [
+    [
+      [
+        4,
+        1140,
+        152,
+        107
+      ],
+      [
+        184,
+        1140,
+        152,
+        107
+      ],
+      [
+        364,
+        1140,
+        152,
+        107
+      ],
+      [
+        544,
+        1140,
+        152,
+        107
+      ],
+      [
+        724,
+        1140,
+        152,
+        107
+      ],
+      [
+        904,
+        1140,
+        152,
+        107
+      ],
+      [
+        1084,
+        1140,
+        152,
+        107
+      ],
+      [
+        1264,
+        1140,
+        152,
+        107
+      ],
+      [
+        1444,
+        1140,
+        152,
+        107
+      ],
+      [
+        1624,
+        1140,
+        152,
+        107
+      ]
+    ],
+    [
+      [
+        4,
+        1255,
+        166,
+        110
+      ],
+      [
+        184,
+        1255,
+        166,
+        110
+      ],
+      [
+        364,
+        1255,
+        166,
+        110
+      ],
+      [
+        544,
+        1255,
+        166,
+        110
+      ],
+      [
+        724,
+        1255,
+        166,
+        110
+      ],
+      [
+        904,
+        1255,
+        166,
+        110
+      ],
+      [
+        1084,
+        1255,
+        166,
+        110
+      ],
+      [
+        1264,
+        1255,
+        166,
+        110
+      ],
+      [
+        1444,
+        1255,
+        166,
+        110
+      ],
+      [
+        1624,
+        1255,
+        166,
+        110
+      ]
+    ],
+    [
+      [
+        4,
+        1370,
+        153,
+        109
+      ],
+      [
+        184,
+        1370,
+        153,
+        109
+      ],
+      [
+        364,
+        1370,
+        153,
+        109
+      ],
+      [
+        544,
+        1370,
+        153,
+        109
+      ],
+      [
+        724,
+        1370,
+        153,
+        109
+      ],
+      [
+        904,
+        1370,
+        153,
+        109
+      ],
+      [
+        1084,
+        1370,
+        153,
+        109
+      ],
+      [
+        1264,
+        1370,
+        153,
+        109
+      ],
+      [
+        1444,
+        1370,
+        153,
+        109
+      ],
+      [
+        1624,
+        1370,
+        153,
+        109
+      ]
+    ],
+    [
+      [
+        4,
+        1485,
+        154,
+        108
+      ],
+      [
+        184,
+        1485,
+        154,
+        108
+      ],
+      [
+        364,
+        1485,
+        154,
+        108
+      ],
+      [
+        544,
+        1485,
+        154,
+        108
+      ],
+      [
+        724,
+        1485,
+        154,
+        108
+      ],
+      [
+        904,
+        1485,
+        154,
+        108
+      ],
+      [
+        1084,
+        1485,
+        154,
+        108
+      ],
+      [
+        1264,
+        1485,
+        154,
+        108
+      ],
+      [
+        1444,
+        1485,
+        154,
+        108
+      ],
+      [
+        1624,
+        1485,
+        154,
+        108
+      ]
+    ]
+  ],
+  "destinations": [
+    [
+      518,
+      193,
+      152,
+      107
+    ],
+    [
+      684,
+      196,
+      166,
+      110
+    ],
+    [
+      975,
+      199,
+      153,
+      109
+    ],
+    [
+      1149,
+      199,
+      154,
+      108
+    ]
+  ],
+  "order": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "seasons": [
+    {
+      "id": 1,
+      "name": "Winter",
+      "originalLight": "night",
+      "lights": {
+        "dawn": {
+          "file": "Molas-1-dawn.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3608732,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "0716",
+          "sha256": "296ecd96ff43fdae8f0113e02c3cd033c6d382c87a00a75b75bbe8475f8c03df"
+        },
+        "day": {
+          "file": "Molas-1-day.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3682191,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1148",
+          "sha256": "adb70bcf1bd5fc36c971b909408890e114dcc23ded72a2cde0b49b62f5506587"
+        },
+        "dusk": {
+          "file": "Molas-1-dusk.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3520058,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1652",
+          "sha256": "d64cc912eba1d972ad0d5bd48f5bb6e4d3c1805b6f9c32224aa5ff33794e1722"
+        },
+        "night": {
+          "file": "Molas-1-night.png",
+          "width": 1839,
+          "height": 1880,
+          "bytes": 3521547,
+          "proofSky": [
+            0,
+            1600,
+            1839,
+            275
+          ],
+          "hasProofSky": true,
+          "time": "2134",
+          "sha256": "399d5aef436618a9f9e4c5e17474df34dc4bdc23926db7216b7ed20e938589b7"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Thaw",
+      "originalLight": "dawn",
+      "lights": {
+        "dawn": {
+          "file": "Molas-2-dawn.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3948874,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "0842",
+          "sha256": "0f0954de2e0d5475cd964b4b9898899b29f36baae5c455acdcb85b31536ea423"
+        },
+        "day": {
+          "file": "Molas-2-day.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3821426,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1336",
+          "sha256": "1b2c02711da429b272e37fd38b8014c2f387f57c4c37669bd1b1591adb38ab99"
+        },
+        "dusk": {
+          "file": "Molas-2-dusk.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3668994,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1957",
+          "sha256": "0ba2ba5b9df19d4ec5e42a00ac030b1844629fcc238fe13e51a12da065f1560c"
+        },
+        "night": {
+          "file": "Molas-2-night.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 2923807,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "2219",
+          "sha256": "5f473a3d0707c663149232146354ff4bed7a751cb4a205dab94a9ec7f4a50ff0"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Late Spring",
+      "originalLight": "day",
+      "lights": {
+        "dawn": {
+          "file": "Molas-3-dawn.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3623012,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "0551",
+          "sha256": "652c7a4b64da49425a44ebcb77e0b04e907eeb2f8e16d069bd266d49fc373a77"
+        },
+        "day": {
+          "file": "Molas-3-day.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3679022,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1023",
+          "sha256": "246fdb1a7dd114ca55d4444c161ae498b68bc925eca002f63f8af695f308472c"
+        },
+        "dusk": {
+          "file": "Molas-3-dusk.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3494866,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "2026",
+          "sha256": "40dfe99709d19daa822f982f23e62668212a516c9a3c0b02b5b5dd910a3b753a"
+        },
+        "night": {
+          "file": "Molas-3-night.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 2724774,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "2308",
+          "sha256": "b8744d6d4160217eac91e90c84c1fa1dece9a11ce889558e9c223bd5b6c0a8bf"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Summer",
+      "originalLight": "dusk",
+      "lights": {
+        "dawn": {
+          "file": "Molas-4-dawn.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3730971,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "0604",
+          "sha256": "e862d2edb044356416d2e70c82ab91376ac3954026c6c1fdc60821ae509d8ec0"
+        },
+        "day": {
+          "file": "Molas-4-day.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3788599,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1429",
+          "sha256": "61e1e1b691e948743c87b53b248d603f8061ab28d8fcb8f91b00aeeaa82833ca"
+        },
+        "dusk": {
+          "file": "Molas-4-dusk.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3875556,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1908",
+          "sha256": "753a6626446a0ea9bc5ab0e9fb8f7fdd3efc80cafc83599585621a2d4170d288"
+        },
+        "night": {
+          "file": "Molas-4-night.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 2846160,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "2247",
+          "sha256": "38975c8cd3f5334329b55f1d814c3894b8d99d0463ca58b8c79e57d625050e9c"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Early Fall",
+      "originalLight": "dusk",
+      "lights": {
+        "dawn": {
+          "file": "Molas-5-dawn.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3748319,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "0703",
+          "sha256": "73b2b99114d8628741977a2fc8f427f191026479e5147d38e6b6dc01e0cc25af"
+        },
+        "day": {
+          "file": "Molas-5-day.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3839359,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1155",
+          "sha256": "9e3a69ecd16e59e034823ebc39d6a2477d0bb6e95fcd53aedde6c2dcc4d4a89f"
+        },
+        "dusk": {
+          "file": "Molas-5-dusk.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3924384,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1817",
+          "sha256": "cfdf9813f8186ab6a02b49275a758f9b10a62a55cbb54a083a4d0d82f5b24ed7"
+        },
+        "night": {
+          "file": "Molas-5-night.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 2892367,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "2128",
+          "sha256": "dea3c20b1f654f29813d9f4f609ff76e8c291cb03feaf1716286e66aa6dcd637"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "First Snow",
+      "originalLight": "day",
+      "lights": {
+        "dawn": {
+          "file": "Molas-6-dawn.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3527440,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "0658",
+          "sha256": "0ac3827bbf386431b200afc9a048e4dd260b71b49d6a14d1066b4962c4d9b3be"
+        },
+        "day": {
+          "file": "Molas-6-day.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3640698,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1256",
+          "sha256": "3bd5bd3fc76b136ff904005469cec67552d58e53af319078e994cd03f2fcb0cb"
+        },
+        "dusk": {
+          "file": "Molas-6-dusk.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 3407279,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "1737",
+          "sha256": "dea665dc33efc087112e3df360e69d5473fba90b78683ae2737f8f44e5110144"
+        },
+        "night": {
+          "file": "Molas-6-night.png",
+          "width": 1839,
+          "height": 1600,
+          "bytes": 2677116,
+          "proofSky": [
+            0,
+            860,
+            1839,
+            275
+          ],
+          "hasProofSky": false,
+          "time": "2014",
+          "sha256": "78f2ea9a67e4baf4daae82625a3f2c3de283ad8a706d51942774196b15f3e345"
+        }
+      }
+    }
+  ],
+  "zone": "America/Denver",
+  "latitude": 37.747444,
+  "longitude": -107.683211,
+  "localTime": "device 24h HHmm",
+  "transition": {
+    "nightMaxDeg": -6,
+    "dayMinDeg": 8,
+    "rising": "dawn",
+    "setting": "dusk"
+  },
+  "seasonStarts": [
+    "12-01",
+    "04-15",
+    "06-01",
+    "07-01",
+    "09-15",
+    "10-16"
+  ],
+  "credit": {
+    "title": "16 21 2509 molas lake.jpg",
+    "author": "Dsdugan",
+    "date": "2016-09-04",
+    "source": "https://commons.wikimedia.org/wiki/File:16_21_2509_molas_lake.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Adapted crop, seasonal composites, atmospheric sky artwork, separate simulated lighting, ice and snow, dogs, flowers, canoe, and clock sprites. Includes AI-assisted artwork."
+  }
+}
